@@ -1,16 +1,16 @@
 name: Unit-tests
 on:
   push:
-    branches: [master]
+    branches: [master, v3]
   pull_request:
-    branches: [master]
+    branches: [master, v3]
 jobs:
   test:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
         os: [macos-latest, ubuntu-latest, windows-latest]
-        node-version: [22.x, 24.x, 25.x]
+        node-version: [22.x, 24.x, 26.x]
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-node@v3
