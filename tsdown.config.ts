@@ -11,7 +11,8 @@ export default defineConfig([
   {
     entry: { index: 'src/cjs.ts' },
     format: 'cjs',
-    dts: false,
+    dts: true,
     sourcemap: true,
+    clean: false,
   },
 ]);
